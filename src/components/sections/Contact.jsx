@@ -1,6 +1,6 @@
 import { useState, useRef } from "react";
 import { motion } from "framer-motion";
-import { FaLinkedin, FaGithub, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import { FaLinkedin, FaGithub, FaEnvelope, FaMapMarkerAlt, FaPhoneAlt } from "react-icons/fa";
 import emailjs from "@emailjs/browser";
 
 const Contact = () => {
@@ -40,9 +40,9 @@ const Contact = () => {
                 <div className="text-center mb-6 lg:mb-12" data-aos="fade-up">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900 tracking-tight">Get In Touch</h2>
                     <div className="w-16 h-1.5 bg-primary mx-auto mb-6 rounded-full"></div>
-                    <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
+                    {/* <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">
                          Have a project in mind or want to discuss an opportunity? I'd love to hear from you.
-                    </p>
+                    </p> */}
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-[2fr_3fr] gap-10 lg:gap-16 items-start">
@@ -64,6 +64,17 @@ const Contact = () => {
                                         <p className="text-[10px] text-primary font-black uppercase tracking-widest mb-1">Email</p>
                                         <a href="mailto:jeevanthomas717@gmail.com" className="text-slate-900 font-bold text-base md:text-lg hover:text-primary transition-colors">
                                             jeevanthomas717@gmail.com
+                                        </a>
+                                    </div>
+                                </div>
+                                <div className="flex flex-row items-center gap-5 group">
+                                    <div className="w-12 h-12 lg:w-14 lg:h-14 bg-white rounded-2xl flex items-center justify-center text-primary text-xl lg:text-2xl flex-shrink-0 shadow-sm border border-borderColor group-hover:bg-primary group-hover:text-white transition-all">
+                                        <FaPhoneAlt />
+                                    </div>
+                                    <div>
+                                        <p className="text-[10px] text-primary font-black uppercase tracking-widest mb-1">Phone</p>
+                                        <a href="tel:+919345470850" className="text-slate-900 font-bold text-base md:text-lg hover:text-primary transition-colors">
+                                            +91 93454 70850
                                         </a>
                                     </div>
                                 </div>

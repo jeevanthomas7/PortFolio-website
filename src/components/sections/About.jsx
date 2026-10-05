@@ -9,16 +9,16 @@ const About = () => {
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
-                        transition={{ duration: 0.6 }}
+                        transition={{ duration: 0.4, delay: 0.05 }}
                     >
-                        <div className="text-center lg:text-left mb-6" data-aos="fade-right">
+                        <div className="text-center lg:text-left mb-6" data-aos="fade-up">
                             <h2 className="text-3xl md:text-4xl font-bold relative inline-block text-slate-900 tracking-tight">
                                 About Me
                                 <span className="absolute -bottom-2 left-1/2 -translate-x-1/2 lg:left-0 lg:translate-x-0 w-16 h-1 bg-primary rounded-full"></span>
                             </h2>
                         </div>
                         <p className="text-slate-600 text-base md:text-lg leading-relaxed mb-6">
-                            I hold a <strong className="text-slate-900 font-semibold">Diploma in Computer Engineering</strong> and am a detail-oriented MERN Stack Developer. My professional background includes <strong className="text-slate-900 font-semibold">3 months of experience as a Frontend Developer</strong> and a <strong className="text-slate-900 font-semibold">6-month internship as a MERN Full-Stack Developer</strong>.
+                            I hold a <strong className="text-slate-900 font-semibold">Diploma in Computer Engineering</strong> and am a detail-oriented MERN Stack Developer. My professional background includes <strong className="text-slate-900 font-semibold">6 months of experience as a Frontend Developer</strong> and a <strong className="text-slate-900 font-semibold">6-month internship as a MERN Full-Stack Developer</strong>.
                         </p>
                         <p className="text-slate-600 text-base md:text-lg leading-relaxed mb-8">
                             Throughout my studies and professional experiences, I have specialized in building highly responsive, user-friendly frontend interfaces and scalable backend systems using MongoDB, Express.js, React.js, and Node.js.
@@ -52,13 +52,13 @@ const About = () => {
                         </p>
                         <ul className="space-y-4 text-slate-600 text-sm md:text-base font-medium">
                             <li className="flex items-center gap-3">
-                                <span className="w-5 text-center">🎓</span> Diploma in Computer Engineering
+                                <span className="w-5 text-center">🎓</span> Diploma in Computer Engineering (Wayanad, Kerala)
                             </li>
                             <li className="flex items-center gap-3">
-                                <span className="w-5 text-center">💻</span> 3 Months Experience as Frontend Developer
+                                <span className="w-5 text-center">💻</span> 6 Months Experience as Frontend Developer (Infopark Koratty, Thrissur)
                             </li>
                             <li className="flex items-center gap-3">
-                                <span className="w-5 text-center">💼</span> 6 Months Internship as MERN Stack Developer
+                                <span className="w-5 text-center">💼</span> 6 Months Internship as MERN Stack Developer (Kochi, Kerala)
                             </li>
                             <li className="flex items-center gap-3">
                                 <span className="w-5 text-center">📍</span> Wayanad, Kerala

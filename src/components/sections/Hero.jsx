@@ -136,7 +136,7 @@ const Hero = () => {
                             className="flex gap-3 mt-10 w-full max-w-xs lg:mx-0 mx-auto"
                         >
                             <StatChip value="1+" label="Years Exp" delay={0.75} />
-                            <StatChip value="10+" label="Projects" delay={0.8} />
+                            <StatChip value="30+" label="Projects" delay={0.8} />
                             <StatChip value="MERN" label="Stack" delay={0.85} />
                         </motion.div>
                     </div>

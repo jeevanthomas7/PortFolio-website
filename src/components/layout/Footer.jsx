@@ -27,9 +27,9 @@ const Footer = ({ onHomeLink }) => {
                                 className="h-7 md:h-8 w-auto object-contain"
                             />
                         </a>
-                        <p className="text-xs font-semibold text-slate-400 mt-3 max-w-xs leading-relaxed">
+                        {/* <p className="text-xs font-semibold text-slate-400 mt-3 max-w-xs leading-relaxed">
                             MERN Stack Developer building responsive & scalable web solutions.
-                        </p>
+                        </p> */}
                     </div>
 
                     <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm font-semibold text-slate-500">

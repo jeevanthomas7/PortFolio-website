@@ -88,11 +88,11 @@ const Projects = ({ onSelectProject }) => {
                         Featured Projects
                     </motion.h2>
                     <div className="w-16 h-1.5 bg-primary mx-auto mb-6 rounded-full"></div>
-                    <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg">
+                    {/* <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg">
 A selection of my recent work bridging frontend interfaces and backend APIs.
 
 
-                    </p>
+                    </p> */}
                 </div>
 
                 <div className="relative md:hidden w-full">

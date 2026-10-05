@@ -6,18 +6,33 @@ import {
     FaCss3Alt,
     FaNodeJs,
     FaGitAlt,
-    FaGithub
+    FaGithub,
+    FaGoogle
 } from "react-icons/fa";
 import {
     SiJavascript,
+    SiTypescript,
+    SiPhp,
+    SiPython,
+    SiNextdotjs,
     SiTailwindcss,
+    SiGreensock,
+    SiFramer,
+    SiThreedotjs,
+    SiSwiper,
+    SiLucide,
     SiExpress,
     SiMongodb,
     SiMysql,
     SiPostman,
     SiVercel,
     SiNetlify,
-    SiRazorpay
+    SiRazorpay,
+    SiLaravel,
+    SiJsonwebtokens,
+    SiSocketdotio,
+    SiRender,
+    SiCloudinary
 } from "react-icons/si";
 
 const GeminiIcon = () => (
@@ -47,27 +62,51 @@ const VercelIcon = () => (
 );
 
 const skillsData = [
+    // Languages
+    { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", category: "Languages" },
+    { name: "TypeScript", icon: SiTypescript, color: "#3178C6", category: "Languages" },
+    { name: "PHP", icon: SiPhp, color: "#777BB4", category: "Languages" },
+    { name: "Python", icon: SiPython, color: "#3776AB", category: "Languages" },
+
+    // Frontend
     { name: "React", icon: FaReact, color: "#61DAFB", category: "Frontend" },
-    { name: "JavaScript", icon: SiJavascript, color: "#F7DF1E", category: "Frontend" },
+    { name: "Next.js", icon: SiNextdotjs, color: "#000000", category: "Frontend" },
     { name: "HTML5", icon: FaHtml5, color: "#E34F26", category: "Frontend" },
     { name: "CSS3", icon: FaCss3Alt, color: "#1572B6", category: "Frontend" },
     { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4", category: "Frontend" },
+    { name: "GSAP", icon: SiGreensock, color: "#88CE02", category: "Frontend" },
+    { name: "Framer Motion", icon: SiFramer, color: "#0055FF", category: "Frontend" },
+    { name: "Three.js", icon: SiThreedotjs, color: "#000000", category: "Frontend" },
+    { name: "Swiper.js", icon: SiSwiper, color: "#6332F6", category: "Frontend" },
+    { name: "Lucide Icons", icon: SiLucide, color: "#F56565", category: "Frontend" },
+
+    // Backend
     { name: "Node.js", icon: FaNodeJs, color: "#339933", category: "Backend" },
     { name: "Express", icon: ExpressIcon, custom: true, category: "Backend" },
+    { name: "Laravel", icon: SiLaravel, color: "#FF2D20", category: "Backend" },
+    { name: "JWT Auth", icon: SiJsonwebtokens, color: "#000000", category: "Backend" },
+    { name: "Google OAuth", icon: FaGoogle, color: "#4285F4", category: "Backend" },
+    { name: "Socket.io", icon: SiSocketdotio, color: "#010101", category: "Backend" },
+    { name: "Razorpay", icon: SiRazorpay, color: "#0B72E7", category: "Backend" },
+
+    // Database
     { name: "MongoDB", icon: SiMongodb, color: "#47A248", category: "Database" },
     { name: "MySQL", icon: SiMysql, color: "#4479A1", category: "Database" },
+
+    // Platforms & Tools
     { name: "Git", icon: FaGitAlt, color: "#F05032", category: "Platforms" },
     { name: "GitHub", icon: FaGithub, color: "#181717", category: "Platforms" },
     { name: "Postman", icon: SiPostman, color: "#FF6C37", category: "Platforms" },
     { name: "Vercel", icon: VercelIcon, custom: true, category: "Platforms" },
     { name: "Netlify", icon: SiNetlify, color: "#00C8C8", category: "Platforms" },
-    { name: "Gemini AI", icon: GeminiIcon, custom: true, category: "Platforms" },
-    { name: "Razorpay", icon: SiRazorpay, color: "#0B72E7", category: "Platforms" }
+    { name: "Render", icon: SiRender, color: "#46E3B7", category: "Platforms" },
+    { name: "Cloudinary", icon: SiCloudinary, color: "#3448C5", category: "Platforms" },
+    { name: "Gemini AI", icon: GeminiIcon, custom: true, category: "Platforms" }
 ];
 
 const Skills = () => {
     const [activeCategory, setActiveCategory] = useState("All");
-    const categories = ["All", "Frontend", "Backend", "Database", "Platforms"];
+    const categories = ["All", "Languages", "Frontend", "Backend", "Database", "Platforms"];
 
     const filteredSkills = activeCategory === "All"
         ? skillsData
@@ -79,9 +118,9 @@ const Skills = () => {
                 <div className="text-center mb-8 lg:mb-12" data-aos="fade-up">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4 text-slate-900 tracking-tight">Skills & Technologies</h2>
                     <div className="w-16 h-1.5 bg-primary mx-auto mb-6 rounded-full"></div>
-                    <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg">
+                    {/* <p className="text-slate-500 max-w-2xl mx-auto text-base md:text-lg">
                         A comprehensive showcase of my technical stack and tools for building full-stack applications.
-                    </p>
+                    </p> */}
                 </div>
 
                 <div className="flex flex-wrap justify-center gap-2.5 mb-6 lg:mb-12">

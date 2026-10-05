@@ -1,18 +1,19 @@
 import { useState, useRef } from "react";
 import { motion } from "framer-motion";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin } from "lucide-react";
 
 const experiences = [
     {
         type: "work",
         title: "Frontend Developer",
         company: "Ynot Info Solutions",
-        period: "March 2026 – May 2026",
+        location: "Infopark Koratty, Thrissur",
+        period: "March 2026 – Sep 2026",
         responsibilities: [
-            "Built high-performance, responsive web applications using HTML, CSS, JavaScript, and React",
+            "Built high-performance, responsive web applications using HTML, CSS, JavaScript, React, and Laravel",
+            "Developed dynamic web components and integrated RESTful APIs with Laravel backend services",
             "Collaborated closely with design teams to translate UI/UX wireframes into functional, clean code",
             "Optimized web application performance, accessibility, and responsiveness for various devices",
-            "Integrated secure and dynamic RESTful API endpoints for seamless frontend-backend communication",
             "Conducted thorough unit testing and debugging to ensure cross-browser compatibility and stability",
             "Participated in agile sprints, daily standups, and code review sessions to maintain development quality",
         ],
@@ -21,6 +22,7 @@ const experiences = [
         type: "work",
         title: "MERN Full-Stack Developer Intern",
         company: "OneTeam Solutions",
+        location: "Kochi, Kerala",
         period: "July 2025 – Jan 2026",
         responsibilities: [
             "Developed interactive and dynamic full-stack features using React.js, Express.js, and Node.js",
@@ -35,6 +37,7 @@ const experiences = [
         type: "education",
         title: "Diploma in Computer Engineering",
         company: "Govt Polytechnic College Meppadi, Calicut University",
+        location: "Wayanad, Kerala",
         period: "2022 — 2025",
         responsibilities: [
             "Completed coursework in software engineering, database management systems, and web architecture",
@@ -170,7 +173,15 @@ const Experience = () => {
                                     </div>
 
                                     <h3 className="text-lg md:text-xl font-bold text-textPrimary tracking-tight mb-1">{exp.title}</h3>
-                                    <p className="text-slate-500 font-semibold text-sm md:text-base mb-6">{exp.company}</p>
+                                    <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-6 text-slate-500 font-semibold text-sm md:text-base">
+                                        <span>{exp.company}</span>
+                                        {exp.location && (
+                                            <span className="flex items-center text-slate-400 text-xs md:text-sm font-medium border-l border-slate-200 pl-3">
+                                                <MapPin size={14} className="mr-1 text-primary inline-block flex-shrink-0" />
+                                                {exp.location}
+                                            </span>
+                                        )}
+                                    </div>
 
                                     <ul className="space-y-3.5 text-textSecondary text-xs md:text-sm font-medium leading-relaxed">
                                         {exp.responsibilities.map((resp, i) => (

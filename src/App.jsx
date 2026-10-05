@@ -16,7 +16,7 @@ function App() {
 
   useEffect(() => {
     AOS.init({
-      duration: 800,
+      duration: 500,
       once: true,
       easing: 'ease-in-out',
     });

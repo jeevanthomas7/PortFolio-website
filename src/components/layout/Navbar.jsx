@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { HiMenu, HiX } from "react-icons/hi";
+import { HiMenu, HiX, HiChatAlt2 } from "react-icons/hi";
 import logo from "../../assets/logoname.png";
 
 const Navbar = ({ onHomeLink, activeProject }) => {
@@ -120,7 +120,7 @@ const Navbar = ({ onHomeLink, activeProject }) => {
                     />
                 </a>
 
-                <div className="hidden md:flex items-center space-x-8">
+                <div className="hidden md:flex items-center space-x-6 lg:space-x-8">
                     {navLinks.map((link) => (
                         <a
                             key={link.id}
@@ -139,6 +139,15 @@ const Navbar = ({ onHomeLink, activeProject }) => {
                             )}
                         </a>
                     ))}
+
+                    <a
+                        href="#contact"
+                        onClick={(e) => handleNavLinkClick(e, "contact")}
+                        className="bg-primary text-white hover:bg-hover px-4.5 py-2 rounded-xl text-xs font-bold shadow-md shadow-primary/20 hover:scale-105 active:scale-95 transition-all duration-300 flex items-center gap-1.5 cursor-pointer"
+                    >
+                        <HiChatAlt2 size={16} />
+                        <span>Let's Talk</span>
+                    </a>
                 </div>
 
                 <button
@@ -169,6 +178,14 @@ const Navbar = ({ onHomeLink, activeProject }) => {
                                     {link.name}
                                 </a>
                             ))}
+                            <a
+                                href="#contact"
+                                onClick={(e) => handleNavLinkClick(e, "contact", true)}
+                                className="w-full max-w-xs bg-primary text-white text-center py-3 rounded-xl font-bold text-sm shadow-md shadow-primary/20 hover:bg-hover transition-all flex items-center justify-center gap-2 mt-2 cursor-pointer"
+                            >
+                                <HiChatAlt2 size={18} />
+                                <span>Let's Talk</span>
+                            </a>
                         </div>
                     </motion.div>
                 )}
