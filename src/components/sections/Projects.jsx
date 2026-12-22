@@ -34,30 +34,30 @@ const projects = [
         demo: "https://sky-chat-ai.vercel.app/",
         image: chatbot
     },
-    {
-        title: "Ecommerce Jewellery",
-        description: "A premium storefront tailored for high-end retail. Delivers a sophisticated experience with fluid animations, dynamic product filtering, and a seamless checkout architecture.",
-        tags: ["React", "Tailwind CSS", "Redux", "Framer"],
-        github: "https://github.com/jeevanthomas7/jewellery-theme",
-        demo: "https://ecommerce-jewellery-in.netlify.app/",
-        image: EcommerceJewellery
-    },
-    {
-        title: "Restaurant Theme",
-        description: "A beautifully crafted, fully responsive landing page optimized for hospitality. Showcases immersive imagery, interactive menu interfaces, and a refined booking flow.",
-        tags: ["React", "UI/UX", "Responsive", "CSS3"],
-        github: "https://github.com/jeevanthomas7/Resturant-theme",
-        demo: "https://resturant-in.netlify.app/",
-        image: RestaurantTheme
-    },
-    {
-        title: "3D Design Portfolio",
-        description: "An immersive web experience utilizing WebGL and Three.js. Features optimized 3D model rendering, custom shaders, and complex spatial camera animations.",
-        tags: ["Three.js", "React Three Fiber", "WebGL", "GSAP"],
-        github: "https://github.com/jeevanthomas7/NJ-WORKS-3d-design",
-        demo: "https://nj-works.vercel.app/",
-        image: ThreeDDesign
-    }
+    // {
+    //     title: "Ecommerce Jewellery",
+    //     description: "A premium storefront tailored for high-end retail. Delivers a sophisticated experience with fluid animations, dynamic product filtering, and a seamless checkout architecture.",
+    //     tags: ["React", "Tailwind CSS", "Redux", "Framer"],
+    //     github: "https://github.com/jeevanthomas7/jewellery-theme",
+    //     demo: "https://ecommerce-jewellery-in.netlify.app/",
+    //     image: EcommerceJewellery
+    // },
+    // {
+    //     title: "Restaurant Theme",
+    //     description: "A beautifully crafted, fully responsive landing page optimized for hospitality. Showcases immersive imagery, interactive menu interfaces, and a refined booking flow.",
+    //     tags: ["React", "UI/UX", "Responsive", "CSS3"],
+    //     github: "https://github.com/jeevanthomas7/Resturant-theme",
+    //     demo: "https://resturant-in.netlify.app/",
+    //     image: RestaurantTheme
+    // },
+    // {
+    //     title: "3D Design Portfolio",
+    //     description: "An immersive web experience utilizing WebGL and Three.js. Features optimized 3D model rendering, custom shaders, and complex spatial camera animations.",
+    //     tags: ["Three.js", "React Three Fiber", "WebGL", "GSAP"],
+    //     github: "https://github.com/jeevanthomas7/NJ-WORKS-3d-design",
+    //     demo: "https://nj-works.vercel.app/",
+    //     image: ThreeDDesign
+    // }
 ];
 
 const Projects = ({ onSelectProject }) => {
